@@ -13,4 +13,9 @@ The default shell for Mac is bash. You can access the command-line via the Termi
 # Shell Commands
 A detailed set of lessons and exercises can be found through [Software Carpentry](http://swcarpentry.github.io/shell-novice/).   
 
-During this course, you will be expected to be comfortable with the key points from lessons [1](http://swcarpentry.github.io/shell-novice/01-intro/index.html),[2](http://swcarpentry.github.io/shell-novice/02-filedir/index.html),[3](http://swcarpentry.github.io/shell-novice/03-create/index.html),[4](http://swcarpentry.github.io/shell-novice/04-pipefilter/index.html), and [7](http://swcarpentry.github.io/shell-novice/07-find/index.html).
+During this course, you will be expected to be comfortable with the key points from lessons:
+* [1 - Introducing the Shell](http://swcarpentry.github.io/shell-novice/01-intro/index.html)
+* [2 - Navigating Files and Directories](http://swcarpentry.github.io/shell-novice/02-filedir/index.html)
+* [3 - Working With Files and Directories](http://swcarpentry.github.io/shell-novice/03-create/index.html)
+* [4 - Pipes and Filters](http://swcarpentry.github.io/shell-novice/04-pipefilter/index.html)
+* [7 - Finding Things](http://swcarpentry.github.io/shell-novice/07-find/index.html)
