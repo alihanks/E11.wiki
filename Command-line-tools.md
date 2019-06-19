@@ -1,6 +1,3 @@
-# Shell Commands
-A detailed set of lessons and exercises can be found through [Software Carpentry](http://swcarpentry.github.io/shell-novice/). During this course, you will be expected to be comfortable with the key points from lessons [1](http://swcarpentry.github.io/shell-novice/01-intro/index.html),[2](http://swcarpentry.github.io/shell-novice/02-filedir/index.html),[3](http://swcarpentry.github.io/shell-novice/03-create/index.html),[4](http://swcarpentry.github.io/shell-novice/04-pipefilter/index.html), and [7](http://swcarpentry.github.io/shell-novice/07-find/index.html).
-
 # Terminal Applications
 For this class, you will be using many command-line tools. This requires that you become familiar with using a command line **shell** such as the Unix Shell or PowerShell. We will focus on **bash**, as it is generally the most commonly used Unix Shell language, and the default for the Raspberry Pi computers we will be working with. Therefore, all of our instructions and examples will assume the use of bash. However, if you are already familiar with an alternative or have a different preference, you may choose to use those on the understanding that any related support needed must be found elsewhere. On all operating systems, the shell will be accessible via a terminal application of some type, and these can generally be located via the applications menu or search bar. There are a variety of terminal applications to choose from with various advantages (search capabilities, tabs, etc.). I will point out the most common options here, but I encourage you to explore alternatives that may provide additional developer features.
 
@@ -13,3 +10,7 @@ The default shell language for Windows is PowerShell, which has all of the funct
 ### Mac
 The default shell for Mac is bash. You can access the command-line via the Terminal program in the _Application/Utilities_ folder which comes pre-installed. Other terminal apps available for Mac include xterm (accessed through XQuarty in the Utilities folder) or [iTerm2](https://www.iterm2.com/).
 
+# Shell Commands
+A detailed set of lessons and exercises can be found through [Software Carpentry](http://swcarpentry.github.io/shell-novice/).   
+
+During this course, you will be expected to be comfortable with the key points from lessons [1](http://swcarpentry.github.io/shell-novice/01-intro/index.html),[2](http://swcarpentry.github.io/shell-novice/02-filedir/index.html),[3](http://swcarpentry.github.io/shell-novice/03-create/index.html),[4](http://swcarpentry.github.io/shell-novice/04-pipefilter/index.html), and [7](http://swcarpentry.github.io/shell-novice/07-find/index.html).
