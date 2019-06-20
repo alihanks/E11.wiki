@@ -13,7 +13,7 @@ The default shell for Mac is bash. You can access the command-line via the Termi
 # Shell Commands
 A detailed set of lessons and exercises can be found through [Software Carpentry](http://swcarpentry.github.io/shell-novice/).   
 
-During this course, you will be expected to be comfortable with the key points from lessons:
+During this course, you will be expected to be comfortable with the key points from these lessons:
 * [1 - Introducing the Shell](http://swcarpentry.github.io/shell-novice/01-intro/index.html)
     * A shell is a program whose primary purpose is to read commands and run other programs.
     * The shell’s main advantages are its high action-to-keystroke ratio, its support for automating repetitive tasks, and its capacity to access networked machines.
