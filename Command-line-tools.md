@@ -15,9 +15,9 @@ A detailed set of lessons and exercises can be found through [Software Carpentry
 
 During this course, you will be expected to be comfortable with the key points from lessons:
 * [1 - Introducing the Shell](http://swcarpentry.github.io/shell-novice/01-intro/index.html)
-    A shell is a program whose primary purpose is to read commands and run other programs.
-    The shell’s main advantages are its high action-to-keystroke ratio, its support for automating repetitive tasks, and its capacity to access networked machines.
-    The shell’s main disadvantages are its primarily textual nature and how cryptic its commands and operation can be.
+    * A shell is a program whose primary purpose is to read commands and run other programs.
+    * The shell’s main advantages are its high action-to-keystroke ratio, its support for automating repetitive tasks, and its capacity to access networked machines.
+    * The shell’s main disadvantages are its primarily textual nature and how cryptic its commands and operation can be.
 * [2 - Navigating Files and Directories](http://swcarpentry.github.io/shell-novice/02-filedir/index.html)
 * [3 - Working With Files and Directories](http://swcarpentry.github.io/shell-novice/03-create/index.html)
 * [4 - Pipes and Filters](http://swcarpentry.github.io/shell-novice/04-pipefilter/index.html)
