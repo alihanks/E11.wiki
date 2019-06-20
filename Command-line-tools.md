@@ -24,12 +24,37 @@ During this course, you will be expected to be comfortable with the key points f
     * Directories can also store other directories, which forms a directory tree.
     * `cd path` changes the current working directory (**cwd**).
     * `ls path` prints a listing of a specific file or directory; `ls` on its own lists the cwd
-    * `pwd` prints the user’s current working directory.
+    * `pwd` prints the user’s cwd.
     * `/` on its own is the root directory of the whole file system.
     * A relative path specifies a location starting from the current location.
     * An absolute path specifies a location from the root of the file system.
     * Directory names in a path are separated with `/` on Unix, but `\` on Windows.
     * `..` means ‘the directory above the current one’; `.` on its own means 'the cwd’.
 * [3 - Working With Files and Directories](http://swcarpentry.github.io/shell-novice/03-create/index.html)
+    * `cp old new` copies a file.
+    * `mkdir path` creates a new directory.
+    * `mv old new` moves (renames) a file or directory.
+    * `rm path` removes (deletes) a file.
+    * `*` matches zero or more characters in a filename, so `*.txt` matches all files ending in `.txt`.
+    * `?` matches any single character in a filename, so `?.txt` matches `a.txt` but not `any.txt`.
+    * Use of the Control key may be described in many ways, including `Ctrl-X`, `Control-X`, and `^X`.
+    * The shell does not have a trash bin: once something is deleted, it’s really gone.
+    * Most files’ names are `something.extension`. The extension isn’t required, and doesn’t guarantee anything, but is normally used to indicate the type of data in the file.
+    * Depending on the type of work you do, you may need a more powerful text editor than Nano.
 * [4 - Pipes and Filters](http://swcarpentry.github.io/shell-novice/04-pipefilter/index.html)
+    * `cat` displays the contents of its inputs.
+    * `head` displays the first 10 lines of its input.
+    * `tail` displays the last 10 lines of its input.
+    * `sort` sorts its inputs.
+    * `wc` counts lines, words, and characters in its inputs.
+    * `command > file` redirects a command’s output to a file (overwriting any existing content).
+    * `command >> file` appends a command’s output to a file.
+    * `<` operator redirects input to a command
+    * `first | second` is a pipeline: the output of the first command is used as the input to the second.
+    * The best way to use the shell is to use pipes to combine simple single-purpose programs (filters).
 * [7 - Finding Things](http://swcarpentry.github.io/shell-novice/07-find/index.html)
+    * `find` finds files with specific properties that match patterns.
+    * `grep` selects lines in files that match patterns.
+    * `--help` is an option supported by many bash commands, and programs that can be run from within Bash, to display more information on how to use these commands or programs.
+    * `man command` displays the manual page for a given command.
+    * `$(command)` inserts a command’s output in place.
