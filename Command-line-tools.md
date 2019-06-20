@@ -22,14 +22,14 @@ During this course, you will be expected to be comfortable with the key points f
     * The file system is responsible for managing information on the disk.
     * Information is stored in files, which are stored in directories (folders).
     * Directories can also store other directories, which forms a directory tree.
-    * `cd path` changes the current working directory.
-    * `ls path` prints a listing of a specific file or directory; `ls` on its own lists the current working directory
+    * `cd path` changes the current working directory (**cwd**).
+    * `ls path` prints a listing of a specific file or directory; `ls` on its own lists the cwd
     * `pwd` prints the user’s current working directory.
     * `/` on its own is the root directory of the whole file system.
     * A relative path specifies a location starting from the current location.
     * An absolute path specifies a location from the root of the file system.
     * Directory names in a path are separated with `/` on Unix, but `\` on Windows.
-    * `..` means ‘the directory above the current one’; `.` on its own means ‘the current directory’.
+    * `..` means ‘the directory above the current one’; `.` on its own means 'the cwd’.
 * [3 - Working With Files and Directories](http://swcarpentry.github.io/shell-novice/03-create/index.html)
 * [4 - Pipes and Filters](http://swcarpentry.github.io/shell-novice/04-pipefilter/index.html)
 * [7 - Finding Things](http://swcarpentry.github.io/shell-novice/07-find/index.html)
