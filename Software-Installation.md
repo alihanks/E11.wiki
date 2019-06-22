@@ -11,7 +11,7 @@ In modern computing, we interface with the computers either through a [Graphical
 * [Text Editors and IDEs](#editors)
 * [Configuring your environment](#environment)
 
-<a name="terminal"/>
+<a name="terminal"></a>
 ## Terminal and Bash
 
 ### Linux
