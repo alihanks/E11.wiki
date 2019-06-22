@@ -2,9 +2,17 @@ You will need access to several software tools for this course, as well as an up
 
 In modern computing, we interface with the computers either through a [Graphical User Interface (GUI)](https://en.wikipedia.org/wiki/Graphical_user_interface) or a [Command-line user Interface (CLI)](https://en.wikipedia.org/wiki/Command-line_interface). We are all familiar with GUIs, this is how everybody interacts with computers and phones - apps on your phone, web browsers, and your computer file manager are all examples of GUIs, as is your computer Desktop. Less common, but extremely powerful in computing is the command-line interface used for accessing [command-line tools](https://github.com/alihanks/E11/wiki/Command-line-tools). We will focus on command-line methods for installing and running all of the software we discuss here, but in many cases, there will be a GUI alternative.
 
-__TOC__
+#### Table of Contents
+* [Terminal and Bash](#terminal)
+* [Package Managers] (#managers)
+* [Python](#python)
+* [Git](#git)
+* [Jupyter](#jupyter)
+* [Text Editors and IDEs](#editors)
+* [Configuring your environment](#environment)
 
-## Terminal & Bash
+<a name="terminal"/>
+## Terminal and Bash
 
 ### Linux
 All Linux distributions will come with a default terminal emulator and shell language - usually bash - along with several of the most common alternatives. The default terminal will generally be [_(Gnome) terminal_](https://help.gnome.org/users/gnome-terminal/stable/), [_KDE Konsole_](https://konsole.kde.org/), or [_xterm_](https://en.wikipedia.org/wiki/Xterm). A discussion of the top terminal emulators for Linux can be found [here](https://opensource.com/life/17/10/top-terminal-emulators).
@@ -15,7 +23,7 @@ The default shell in all versions of MacOS is Bash, so no need to install anythi
 ### Windows
 The default command line prompt for Windows uses Power Shell, you can access the command prompt by typing `cmd` in the start menu. To run terminal emulators that use Bash, you will need to install the [Bash Shell](https://www.windowscentral.com/how-install-bash-shell-command-line-windows-10) for Windows, Git Bash - which can be installed when installing [Git for Windows](https://git-scm.com/download/win), or use [Anaconda](https://www.anaconda.com/distribution/) to install unix/bash tools with `conda install m2-base`. Anaconda can be used to either through the default command prompt or the Anaconda prompt which comes with Anaconda. We will discuss Anaconda in more detail in the section on package managers.
 
-
+<a name="managers"/>
 ## Package Managers
 During this class, we will rely heavily on several programming tools, namely [Python](https://www.python.org/), [Git](https://git-scm.com/), and [Jupyter](https://jupyter.org/), along with many supporting Python and Unix packages. These tools can all be downloaded and installed separately for your operating system, and supporting Python and Unix packages can also often be installed or built from the source. However, most of these packages will contain interdependencies that are version specific, so it can become challenging to resolve conflicts. For this reason, a [Package Manager](https://en.wikipedia.org/wiki/Package_manager) is typically used to handle the installation of any necessary software packages and any corresponding dependencies (other software those packages rely on). However, in most cases, there will not be a single package manager able to handle all installations. So while you may use an OS-specific package manager to install tools like Python, to install python packages you would then use the python package manager, [pip](https://pip.pypa.io/en/stable/). **Note:** Pip usually gets installed along with python, but you can also install it yourself using [get-pip.py](https://pip.pypa.io/en/stable/installing/). 
 
@@ -54,15 +62,20 @@ Similar to the Mac OS, the proprietary nature of Windows means that the [Windows
 
 a discussion of the top [package managers for windows](https://techwiser.com/windows-package-manager/).
 
+<a name="python"/>
 ## Python
 
+<a name="git"/>
 ## Git
 
+<a name="jupyter"/>
 ## Jupyter
 
+<a name="editors"/>
 ## Text Editors and IDEs
 
 ### Mac OS
 You may also like [Xcode](https://apps.apple.com/us/app/xcode/id497799835?ign-mpt=uo%3D4&mt=12).
 
+<a name="environment"/>
 ## Configuring your environment
