@@ -35,7 +35,19 @@ Alternatively, the most popular package manager for Mac OS, [Homebrew](https://d
 ### Mac
 Because the Mac OS is proprietary software, open-source package management tools will be more limited and it may be preferable to install some of the necessary software through stand-alone installers or the [Mac App Store](https://www.apple.com/ca/osx/apps/app-store/) - the proprietary Apple software manager. That said, package management tools can do a good job of helping to handled dependencies and keep software updated. Because of the risk of incompatibility with system tools that are not handled by the package manager, it is generally recommended that you keep packages installed using package managers in a manager specific [path](https://en.wikipedia.org/wiki/Path_(computing)). However, some of the more popular package managers for Mac OS recommend using shared system paths (`/opt/local` or `/usr/local`) as specific package builds often work better in that case. In these cases, `/usr/local` is less likely to cause issues. 
 
-The most highly recommended package manager for Mac OS is [Homebrew](https://brew.sh/). A helpful overview of how to use Homebrew and Homebrew Cask can be found [here](https://www.howtogeek.com/211541/homebrew-for-os-x-easily-installs-desktop-apps-and-terminal-utilities/). The basic
+The most highly recommended package manager for Mac OS is [Homebrew](https://brew.sh/). A helpful overview of how to use Homebrew and Homebrew Cask can be found [here](https://www.howtogeek.com/211541/homebrew-for-os-x-easily-installs-desktop-apps-and-terminal-utilities/). To [install Homebrew](https://www.howtogeek.com/211541/homebrew-for-os-x-easily-installs-desktop-apps-and-terminal-utilities/) from the command line type:
+```
+$ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+to install packages with Homebrew is then as simple as:
+```
+$ brew install <package>
+```
+NOTE: <> is used to indicate a place holder for your user-specific option. So if you wanted to use this instruction to install [`wget`](https://en.wikipedia.org/wiki/Wget) you would type:
+```
+$ brew install wget
+```
+
 
 ### Windows
 Similar to the Mac OS, the proprietary nature of Windows means that the [Windows Store](https://www.microsoft.com/en-us/store/apps/windows) and stand-alone installers can be preferable. Open-source package managers 
