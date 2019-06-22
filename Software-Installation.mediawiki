@@ -2,7 +2,7 @@ You will need access to several software tools for this course, as well as an up
 
 In modern computing, we interface with the computers either through a [Graphical User Interface (GUI)](https://en.wikipedia.org/wiki/Graphical_user_interface) or a [Command-line user Interface (CLI)](https://en.wikipedia.org/wiki/Command-line_interface). We are all familiar with GUIs, this is how everybody interacts with computers and phones - apps on your phone, web browsers, and your computer file manager are all examples of GUIs, as is your computer Desktop. Less common, but extremely powerful in computing is the command-line interface used for accessing [command-line tools](https://github.com/alihanks/E11/wiki/Command-line-tools). We will focus on command-line methods for installing and running all of the software we discuss here, but in many cases, there will be a GUI alternative.
 
-[TOC]
+__TOC__
 
 ## Terminal & Bash
 
