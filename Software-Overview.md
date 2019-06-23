@@ -4,13 +4,64 @@ You will need access to several software tools for this course, as well as an up
 In modern computing, we interface with the computers either through a [Graphical User Interface (GUI)](https://en.wikipedia.org/wiki/Graphical_user_interface) or a [Command-line user Interface (CLI)](https://en.wikipedia.org/wiki/Command-line_interface). We are all familiar with GUIs, this is how everybody interacts with computers and phones - apps on your phone, web browsers, and your computer file manager are all examples of GUIs, as is your computer Desktop. Less common, but extremely powerful in computing is the command-line interface used for accessing [command-line tools](https://github.com/alihanks/E11/wiki/Command-line-tools). We will focus on command-line methods for installing and running all of the software we discuss here, but in many cases, there will be a GUI alternative.
 
 #### Table of Contents
+* [Installation Guide](#install)
 * [Terminal and Bash](#terminal)
 * [Python](#python)
 * [Git](#git)
 * [Jupyter](#jupyter)
 * [Text Editors and IDEs](#editors)
 * [Configuring your environment](#environment)
-* [Package Managers] (#managers)
+* [Package Managers](#managers)
+
+<a name="install></a>
+## Installation Guide
+We will discuss all of the recommended software tools, several alternatives, and many resources for learning more about these tools in great detail in the following sections, but for simplicity, we summarize the general installation steps here.
+### The Bash Shell
+See the [Terminal and Bash](#terminal) section for a discussion of ways of accessing the Bash Shell.
+#### Linux
+The default shell is usually Bash, but if your machine is set up differently you can run it by opening a terminal and typing `bash`. There is no need to install anything.
+#### Mac OS
+The default shell in all versions of macOS is Bash, so no need to install anything.
+#### Windows
+There are many options for how to use Bash Shell in windows, which we will discuss below, but our recommendation is to use the new official Windows Bash Shell. This does not currently come pre-installed. To install the Bash Shell:
+1. Open **_Settings_**.
+2. Click on **_Update & security_**.
+3. Click on **_For Developers_**.
+4. Under "Use developer features", select the **_Developer mode_** option to setup the environment to install Bash and click **_Yes_** on the pop-up message box to turn on developer mode.
+5. After the necessary components have been installed, you'll need to restart your computer.
+6. Once your computer reboots, open **_Control Panel_**.
+7. Click on **_Programs_**.
+8. Click on **_Turn Windows features on or off_**.
+9. Check the **_Windows Subsystem for Linux (beta)_** option and click **_OK_**.
+10. Once the installation is complete, click the **_Restart now_** button to complete the task.
+
+After your computer restarts, you will notice that Bash will not appear in the "Recently added" list of apps, this is because Bash isn't actually installed yet. Now that you have setup the necessary components, use the following steps to complete the installation of Bash:
+
+1. Open Start, do a search for _bash.exe_, and press **Enter**.
+2. On the command prompt, type `y` and press **Enter** to download and install Bash from the Windows Store.
+3. Then you'll need to create a default UNIX user account. This account doesn't have to be the same as your Windows account. Enter the username in the required field and press **Enter** (NOTE: you can't use the username `admin`).
+4. Close the _bash.exe_ command prompt.
+
+Now that you completed the installation and setup, you can open the Bash tool from the Start menu like you would with any other app. 
+
+### Git
+Check out this [comprehensive installation guide](https://www.atlassian.com/git/tutorials/install-git) for all three operating systems.
+#### Linux
+If Git is not already available on your machine you can try to install it via your distribution's package manager. For Debian/Ubuntu run 
+```
+$ sudo apt-get install git 
+```
+and for Fedora run 
+```
+$ sudo dnf install git.
+```
+
+#### Mac OS
+There are options, but the easiest way is to download the latest stand-alone [Git for Mac](https://sourceforge.net/projects/git-osx-installer/files/) installer and follow the installation instructions.  
+NOTE: Because this installer is not signed by the developer, you may have to right-click (control-click) on the .pkg file, click **_Open_**, and click **_Open_** on the pop-up window.  
+NOTE: After installing Git, there will not be anything in your _`/Applications`_ folder, as Git is a command line program.
+
+#### Windows
 
 <a name="terminal"></a>
 ## Terminal and Bash
@@ -44,7 +95,7 @@ $ conda install matplotlib
 ```
 Anaconda can be used both as your default package manager for python in place of pip, and as a tool for managing multiple virtual environments. Using Anaconda in place of pip comes with the caveat that the `conda` package index will not be as complete as pip, so some packages will not be available through conda. That said, you can use a mix of `conda install` and `pip install` commands to install the full set of libraries you want within a given [conda environment](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html).  
 
-When developing your own python code base, it is important to specify the set of third-party libraries your code depends on before publishing or sharing your package. A standard way to do this is by including a `requirements.txt` file to specify the list of third-party packages your library depends on, which is then included during installation using `pip install -r requirements.txt`. The specific version of a third-party package can be specified, but there can still be issues with version conflicts higher up the chain (meaning related to the versions of packages required by those packages). It can be useful to instead specify a dedicated virtual environment, which can lock in the versions for any external python libraries and check for conflicts. One common way to do this is by sharing your [conda environment](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#sharing-an-environment) with a `.yml` file, though the limits of conda mentioned above can still lead to trouble (not all packages will be available through conda). Another option, which is often preferable, is to use [pipenv](https://pypi.org/project/pipenv/) to create your virtual environment with the full pip package index, the list of dependencies is then maintained with a `Pipfile`, and the versions are frozen in with a `Pipfile.lock` file. Check out this nice 
+When developing your own python code base, it is important to specify the set of third-party libraries your code depends on before publishing or sharing your package. A standard way to do this is by including a `requirements.txt` file to specify the list of third-party packages your library depends on, which is then included during installation using `pip install -r requirements.txt`. The specific version of a third-party package can be specified, but there can still be issues with version conflicts higher up the chain (meaning related to the versions of packages required by those packages). It can be useful to instead specify a dedicated virtual environment, which can lock in the versions for any external python libraries and check for conflicts. One common way to do this is by sharing your [conda environment](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#sharing-an-environment) with a `.yml` file, though the limits of conda mentioned above can still lead to trouble (not all packages will be available through conda). Another option, which is often preferable, is to use [pipenv](https://pypi.org/project/pipenv/) to create your virtual environment with the full pip package index, the list of dependencies is then maintained with a `Pipfile`, and the versions are frozen in with a `Pipfile.lock` file. Check out this nice [discussion](https://realpython.com/pipenv-guide/) of the advantages of using pipenv, this [installation tutorial](https://docs.pipenv.org/en/latest/install/), and this [overview of virtual environments](https://docs.python-guide.org/dev/virtualenvs/) for more information.
 
 <a name="git"></a>
 ## Git
@@ -52,7 +103,7 @@ When developing your own python code base, it is important to specify the set of
 <a name="jupyter"></a>
 ## Jupyter
 
-<a name="editors"/>
+<a name="editors"></a>
 ## Text Editors and IDEs
 
 ### Mac OS
