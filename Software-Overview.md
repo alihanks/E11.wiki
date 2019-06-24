@@ -13,7 +13,7 @@ In modern computing, we interface with the computers either through a [Graphical
 * [Configuring your environment](#environment)
 * [Package Managers](#managers)
 
-<a name="install></a>
+<a name="install"></a>
 ## Installation Guide
 We will discuss all of the recommended software tools, several alternatives, and many resources for learning more about these tools in great detail in the following sections, but for simplicity, we summarize the general installation steps here.
 ### The Bash Shell
