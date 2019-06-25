@@ -11,7 +11,7 @@ In modern computing, we interface with the computers either through a [Graphical
 * [Text Editors and IDEs](#editors)
 * [Configuring your environment](#environment)
 * [Package Managers](#managers)
-
+* [References](#refs)
 
 <a name="terminal"></a>
 ## Terminal and Bash
@@ -115,3 +115,15 @@ You can then use chocolatey with:
 ```
 choco install <package>
 ```
+
+<a name="refs"></a>
+## References
+* [Installing Windows Bash Shell](https://www.windowscentral.com/how-install-bash-shell-command-line-windows-10)
+* [Installing Anaconda](https://docs.anaconda.com/anaconda/install/)
+* [Introduction to `conda`](https://docs.conda.io/projects/conda/en/latest/user-guide/getting-started.html)
+* [Installing Git](https://www.atlassian.com/git/tutorials/install-git)
+* [GitHub](https://github.com/), [GitHub Wikipedia page](https://en.wikipedia.org/wiki/GitHub)
+* [Git for Mac](https://sourceforge.net/projects/git-osx-installer/files/), [Git for Windows](https://gitforwindows.org/)
+* [Jupyter Notebooks](https://jupyter-notebook.readthedocs.io/en/stable/notebook.html)
+* [Nano](https://www.nano-editor.org/docs.php)
+* [Editing the Windows `PATH`](https://www.architectryan.com/2018/03/17/add-to-the-path-on-windows-10/)
