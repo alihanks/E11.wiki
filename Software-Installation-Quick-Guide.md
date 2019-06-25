@@ -8,6 +8,7 @@ We discuss all of the recommended software tools, several alternatives, and many
 * [Jupyter](#jupyter)
 * [Text Editors](#editors)
 * [Trouble-shooting](#issues)
+* [References](#refs)
 
 <a name="bash"></a>
 ## The Bash Shell
@@ -20,7 +21,7 @@ The default shell is usually Bash, but if your machine is set up differently you
 The default shell in all versions of macOS is Bash, so no need to install anything.
 
 ### Windows
-There are many options for how to use Bash Shell in windows, which we will discuss below, but our recommendation is to use the new official Windows Bash Shell. This does not currently come pre-installed. To install the Bash Shell:
+There are many options for how to use Bash Shell in windows, which we will discuss below, but our recommendation is to use the new official Windows Bash Shell. This does not currently come pre-installed. To [install the Bash Shell](https://www.windowscentral.com/how-install-bash-shell-command-line-windows-10):
 1. Open **_Settings_**.
 2. Click on **_Update & security_**.
 3. Click on **_For Developers_**.
@@ -45,7 +46,7 @@ Now that you completed the installation and setup, you can open the Bash tool fr
 
 <a name="python"></a>
 ## Python
-There may already be a python version installed on your system. For example, Linux systems use python 2 and 3 for operating system programs. However, we recommend that you install python separately for your own purposes to avoid creating conflicts with the system versions of various python packages. We recommend using [Anaconda](https://www.anaconda.com/) for this. For _Windows_, _MacOS_, and _Linux_ you can [download a stand-alone installer](https://www.anaconda.com/distribution/#download-section) for Python 3.7 or 2.7. You should use the Python 3.7 installer (you can still make a dedicated python 2.7 environment later without installing Anaconda again).  
+There may already be a python version installed on your system. For example, Linux systems use python 2 and 3 for operating system programs. However, we recommend that you install python separately for your own purposes to avoid creating conflicts with the system versions of various python packages. We recommend using [Anaconda](https://www.anaconda.com/) for this. For _Windows_, _MacOS_, and _Linux_ you can [download a stand-alone installer](https://www.anaconda.com/distribution/#download-section) for Python 3.7 or 2.7. You should use the Python 3.7 installer (you can still make a dedicated python 2.7 environment later without installing Anaconda again) and check out their [Installation instructions](https://docs.anaconda.com/anaconda/install/) for more detailed guidelines.  
 
 **NOTE:** We will not be using Anaconda for managing Python and related packages on the Raspberry Pi computers we will be working with. For these, we rely on the Raspbian [package manager](https://github.com/alihanks/E11/wiki/Software-Overview#managers) and system level python installations with pip. 
 
@@ -134,7 +135,9 @@ For example, often when using Anaconda to install Python on Windows, when you th
 6. You will need to restart any apps you want to pick up the new `PATH`, rebooting your computer will ensure that all apps pick up the change.
 7. You can now check your `PATH` in the command or Anaconda prompt with `echo %PATH%` or in Power Shell with `$env:path` or in your Bash Shell with `echo $PATH`
 
-In macOS a similar issue can come up with the location of the Anaconda/Python installation not get added to your bash environment. This shouldn't be an issue for Git as it gets installed in `/usr/local/git`, and places a symlink into `/usr/local/bin`, which should already be in your `PATH`. If this is not the case, these instructions would apply for Git as well. You can check your path by opening a terminal and typing `echo $PATH`. Anaconda usually gets installed in your home directory: `$HOME/anaconda3`, you can check with `ls $HOME/anaconda3`. To add this to your Bash shell environment, you need to edit your `$HOME/.bashrc` file.
+In macOS a similar issue can come up, though it is unlikely, with the location of the Anaconda/Python installation not getting added to your bash `PATH` environment variable. This shouldn't be an issue for Git as it gets installed in `/usr/local/git`, and places a symlink into `/usr/local/bin`, which should already be in your `PATH`. If this is somehow not the case, these instructions would apply for Git as well, adding `/usr/local/git` to your `PATH`.  
+
+You can check your path by opening a terminal and typing `echo $PATH`. Anaconda usually gets installed in your home directory: `$HOME/anaconda3`, you can check with `ls $HOME/anaconda3`. To add this to your Bash shell environment, you need to edit your `$HOME/.bashrc` file.
 ```
 nano ~/.bashrc
 ```
@@ -142,3 +145,17 @@ and add the line
 ```
 export PATH=$HOME/anaconda3/bin:$PATH
 ```
+
+<a name="refs"></a>
+## References
+* [Installing Windows Bash Shell](https://www.windowscentral.com/how-install-bash-shell-command-line-windows-10)
+* [Installing Anaconda](https://docs.anaconda.com/anaconda/install/)
+* [Introduction to `conda`](https://docs.conda.io/projects/conda/en/latest/user-guide/getting-started.html)
+* [Installing Git](https://www.atlassian.com/git/tutorials/install-git)
+* [GitHub](https://github.com/), [GitHub Wikipedia page](https://en.wikipedia.org/wiki/GitHub)
+* [Git for Mac](https://sourceforge.net/projects/git-osx-installer/files/), [Git for Windows](https://gitforwindows.org/)
+* [Jupyter Notebooks](https://jupyter-notebook.readthedocs.io/en/stable/notebook.html)
+* [Nano](https://www.nano-editor.org/docs.php)
+* [Editing the Windows `PATH`](https://www.architectryan.com/2018/03/17/add-to-the-path-on-windows-10/)
+
+
