@@ -69,19 +69,16 @@ For editing code, it is necessary to use a [text editor](https://en.wikipedia.or
 
 There are **many** options, such as the historically popular [vi, or vim](https://www.vim.org/) and [emacs](https://www.gnu.org/software/emacs/), modern open source favorites like [atom](https://atom.io/) or [Visual Studio Code](https://code.visualstudio.com/), or those that _may_ require payment like [Sublime Text](https://www.sublimetext.com/). A full list, with some discussion, can be found [here](https://coderseye.com/best-text-editors-for-programming/) - NOTE: the ordering is [subjective](https://kinsta.com/blog/best-text-editors/) and not [comprehensive](https://en.wikipedia.org/wiki/List_of_text_editors). We recommend one of the modern options highlighted here. 
 
-Beyond editing, many developers choose to use [Integrated development environments (IDEs)](https://en.wikipedia.org/wiki/Integrated_development_environment), which offer additional functionality like in-app code execution/compiling and debugging. The text editors highlighted above offer much of the same functionality, and with the right plugins would generally be considered IDEs even though they don't generally offer code compilation. There are [many top IDEs](https://www.keycdn.com/blog/best-ide), but each will have different strengths and many are not designed to work for python. To offer debugging and code execution features, an IDE must support the programming language in question, so if and when you are choosing to use an IDE, the languages supported and the specific features offered will be an important deciding factor. There are two popular IDEs specifically designed for Python that are worth being aware of, [PyCharm](https://www.jetbrains.com/pycharm/) and [Spyder](https://www.spyder-ide.org/).
+Beyond editing, many developers choose to use [Integrated development environments (IDEs)](https://en.wikipedia.org/wiki/Integrated_development_environment), which offer additional functionality like in-app code execution/compiling and debugging. The text editors highlighted above offer much of the same functionality, and with the right plugins would generally be considered IDEs even though they don't generally offer code compilation. There are [many top IDEs](https://www.keycdn.com/blog/best-ide), but each will have different strengths and many are not designed to work for python. To offer debugging and code execution features, an IDE must support the programming language in question, so if and when you are choosing to use an IDE, the languages supported and the specific features offered will be an important deciding factor. There are two popular IDEs specifically designed for Python that are worth being aware of, [PyCharm](https://www.jetbrains.com/pycharm/) and [Spyder](https://www.spyder-ide.org/). One important note about using IDEs: because these tools allow you to test and run code in-app, your tool of choice will need to be correctly linked to your software installations - meaning the IDE environment will need to include the appropriate path to your Python installation, etc. to work properly. We discuss this more in the section on [Configuring your environment](#environment).
 
 Also worth mentioning is the [lightweight](https://en.wikipedia.org/wiki/Lightweight_software) text-editor/IDE, [Geany](https://www.geany.org/), which is the option available by default for the Raspberry Pi. One of the key selling features of Geany is that it is light-weight - meaning it does not require a lot of memory or CPU - making it ideal for the equally [lightweight](https://whatis.techtarget.com/definition/lightweight) Raspberry Pi. That said, although Geany does offer many of the basic features one might look for in a text-editor, it's lightweight nature means that it does not offer the same wealth of features that many of the other options we've discussed do offer. 
 
-
-<a name="environment"></a>
-## Configuring your environment
 
 <a name="managers"></a>
 ## Package Managers
 During this class, we will rely heavily on several programming tools, namely [Python](https://www.python.org/), [Git](https://git-scm.com/), and [Jupyter](https://jupyter.org/), along with many supporting Python and Unix packages. These tools can all be downloaded and installed separately for your operating system, and supporting Python and Unix packages can also often be installed or built from the source. However, most of these packages will contain interdependencies that are version specific, so it can become challenging to resolve conflicts. For this reason, a [Package Manager](https://en.wikipedia.org/wiki/Package_manager) is typically used to handle the installation of any necessary software packages and any corresponding dependencies (other software those packages rely on). However, in most cases, there will not be a single package manager able to handle all installations. So while you may use an OS-specific package manager to install tools like Python, to install python packages you would then use the python package manager, [pip](https://pip.pypa.io/en/stable/). **Note:** Pip usually gets installed along with python, but you can also install it yourself using [get-pip.py](https://pip.pypa.io/en/stable/installing/). 
 
-There are often many package management tools to choose from. Generally, the major differences will be related to which software packages and versions a given manager maintains, and how they handle dependencies and conflicts between packages. We will discuss some of the more common tools for each operating system here. Package management and understanding your [environment](https://www.webopedia.com/TERM/E/environment.html) - specifically the significance of your [PATH](https://en.wikipedia.org/wiki/PATH_(variable)), will be discussed in more detail as we get into the installation details for specific tools (Python, Git, etc.). I will discuss some of the most widely used options for each operating system here, but a full list of package managers of all types for all systems can be found [here](https://en.wikipedia.org/wiki/List_of_software_package_management_systems).  
+There are often many package management tools to choose from. Generally, the major differences will be related to which software packages and versions a given manager maintains, and how they handle dependencies and conflicts between packages. Package management and understanding your environment - specifically the significance of your PATH, come up frequently as we get into the [installation details](https://github.com/alihanks/E11/wiki/Software-Installation-Guide) for specific tools (Python, Git, etc.) - see the section on [Configuring your environment](#environment). I will discuss some of the most widely used options for each operating system here, but a full list of package managers of all types for all systems can be found [here](https://en.wikipedia.org/wiki/List_of_software_package_management_systems).  
 
 
 Most command-line based package managers will have similar command structures for installing (`<manager> install <package>`) and upgrading (`<manager> upgrade <package>` packages and for keeping the manager up-to-date `<manager> update` with package versions, etc. So, for example, if you are using Homebrew (this will be discussed in more detail below) you would use commands like:
@@ -130,6 +127,30 @@ You can then use chocolatey with:
 ```
 choco install <package>
 ```
+
+
+<a name="environment"></a>
+## Configuring your environment
+
+In the context of software installation and code execution, your [environment](https://www.webopedia.com/TERM/E/environment.html) is important to understand, chiefly as it pertains to the [PATH](https://en.wikipedia.org/wiki/PATH_(variable)) variable that indicates to the system where to look for the appropriate software libraries and executables, etc., but also as a tool for allowing code to run in a way specific to a particular user. It is important to understand what your environment is, how to modify it, and how to access specific environment variables when needed.
+
+As a first step, if you open your bash terminal and type `printenv`, you will see your full current environment. You should see many environment variables specific to your system and how you have configured your terminal, including key variables like:
+```
+SHELL=/bin/bash
+TERM=xterm-color
+LANG=en_US.UTF-8
+HOME=/home/alihanks
+USER=alihanks
+EDITOR=/usr/bin/nano
+PATH=/home/alihanks/anaconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/opt/local/bin
+```
+One of the most import variables listed in this example is your `PATH`, which points to the locations on your system where the binaries and executables for software packages should be installed, allowing you to access those packages from the command-line, or to `import` within Python, etc. For example, if you have installed Python, or any relevant packages, using Anaconda, it will be necessary for your Anaconda `bin` to be part of your `PATH` before you can run Python or import installed libraries. We mentioned above that this can come up when using an IDE, this is because if your IDE does not have the same `PATH` as you see in your terminal environment, it will not know where to look for the software packages you install from the command-line. We discuss some of the ways to update your bath in the section on [Troubleshooting](https://github.com/alihanks/E11/wiki/Software-Installation-Guide#issues).
+
+Another variable that doesn't come up as often with interpreted languages like Python, but can still be important to be aware of is your `LD_LIBRARY_PATH`. This path is distinct from your `PATH`, pointing to compiled code libraries, and usually will look like `LD_LIBRARY_PATH=:/opt/local/lib:/usr/local/lib`.  
+
+
+
+We spent some time discussing the importance of virtual environments when installing Python packages. Essentially, these virtual environments are doing two things: they are creating a unique installation of python and all associated libraries, and they are setting the PATH for that environment to point to that location.  
 
 <a name="refs"></a>
 ## References
