@@ -107,10 +107,14 @@ We will be using [Jupyter Notebooks](https://jupyter-notebook.readthedocs.io/en/
 pip install --upgrade pip
 pip install jupyter
 ```
-or if you are maintaining both python 2 and python 3, you can install jupyter for a specific version with:
+or if you are maintaining both python 2 and python 3, you can install jupyter for a specific version with
 ```
 python3 -m pip install --upgrade pip
 python3 -m pip install jupyter
+```
+or by specifying the pip installer with
+```
+pip3 install jupyter
 ```
 
 <a name="editors"></a>
