@@ -132,9 +132,9 @@ choco install <package>
 <a name="environment"></a>
 ## Configuring your environment
 
-In the context of software installation and code execution, your [environment](https://www.webopedia.com/TERM/E/environment.html) is important to understand, chiefly as it pertains to the [PATH](https://en.wikipedia.org/wiki/PATH_(variable)) variable that indicates to the system where to look for the appropriate software libraries and executables, etc., but also as a tool for allowing code to run in a way specific to a particular user. It is important to understand what your environment is, how to modify it, and how to access specific environment variables when needed.
+In the context of software installation and code execution, it is important to understand your computer [environment](https://www.webopedia.com/TERM/E/environment.html): what it is, how to modify it, and how to access environment variables when needed. Specifically, there are key elements of your environment such as the [PATH](https://en.wikipedia.org/wiki/PATH_(variable)) variable, which indicates to the system where to look for the appropriate software executables, that can be modified when you wish to use particular software. When we talk about virtual environments in the context of Python and Anaconda, this essentially comes down to changing your `PATH` to point to a specific set of executables, which in turn points python to a configuration unique to that environment. Environment variables can also come into play as a method for allowing code to be configurable by the user. 
 
-As a first step, if you open your bash terminal and type `printenv`, you will see your full current environment. You should see many environment variables specific to your system and how you have configured your terminal, including key variables like:
+As a first step to becoming familiar with your environment, if you open your bash terminal and type `printenv`, you will see your full current environment. You should see many environment variables specific to your system and how you have configured your terminal, including key variables like:
 ```
 SHELL=/bin/bash
 TERM=xterm-color
@@ -146,11 +146,10 @@ PATH=/home/alihanks/anaconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:
 ```
 One of the most import variables listed in this example is your `PATH`, which points to the locations on your system where the binaries and executables for software packages should be installed, allowing you to access those packages from the command-line, or to `import` within Python, etc. For example, if you have installed Python, or any relevant packages, using Anaconda, it will be necessary for your Anaconda `bin` to be part of your `PATH` before you can run Python or import installed libraries. We mentioned above that this can come up when using an IDE, this is because if your IDE does not have the same `PATH` as you see in your terminal environment, it will not know where to look for the software packages you install from the command-line. We discuss some of the ways to update your bath in the section on [Troubleshooting](https://github.com/alihanks/E11/wiki/Software-Installation-Guide#issues).
 
-Another variable that doesn't come up as often with interpreted languages like Python, but can still be important to be aware of is your `LD_LIBRARY_PATH`. This path is distinct from your `PATH`, pointing to compiled code libraries, and usually will look like `LD_LIBRARY_PATH=:/opt/local/lib:/usr/local/lib`.  
+Another variable that doesn't come up as often with interpreted languages like Python, but can still be important to be aware of, is your `LD_LIBRARY_PATH`. This path is distinct from your `PATH`, pointing to compiled code libraries, and usually will look similar to this:`LD_LIBRARY_PATH=:/opt/local/lib:/usr/local/lib`. Although Python does rely heavily on compiled libraries, the details are largely hidden from the user. When using compiled languages like C++ or Java, you as a developer would encounter your `LD_LIBRARY_PATH` much more.
 
 
-
-We spent some time discussing the importance of virtual environments when installing Python packages. Essentially, these virtual environments are doing two things: they are creating a unique installation of python and all associated libraries, and they are setting the PATH for that environment to point to that location.  
+As mentioned, we spent some time discussing the importance of virtual environments when installing Python packages. Essentially, these virtual environments are doing two things: they are creating a unique installation of python and all associated libraries, and they are setting the `PATH` for that environment to point to that location.  
 
 <a name="refs"></a>
 ## References
