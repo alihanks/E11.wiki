@@ -35,7 +35,8 @@ Git is a command-line program, so when we discuss examples of how to use git, or
 
 <a name="python"></a>
 ## Python
-Python is a high-level, interpreted and general-purpose dynamic programming language that focuses on code readability. The syntax in Python helps the programmers to do coding in fewer steps as compared to Java or C++. It's widely used because of its multiple programming paradigms, which usually involve imperative and object-oriented functional programming. It has a comprehensive and large standard [library](https://en.wikipedia.org/wiki/Library_(computing)) that has automatic memory management and dynamic features.
+Python is a high-level, interpreted and general-purpose dynamic programming language that focuses on code readability. The syntax in Python helps the programmers to do coding in fewer steps as compared to Java or C++. It's widely used because of its multiple programming paradigms, which usually involve imperative and object-oriented functional programming. It has a comprehensive and large standard [library](https://en.wikipedia.org/wiki/Library_(computing)) that has automatic memory management and dynamic features.  
+
 
 There are several ways to install [Python](https://www.python.org/), including by simply downloading the installer from the website. As with any programming language, much of the utility of Python comes from the active developer community building and sharing libraries that go far beyond the already extensive standard library. [Pip](https://pip.pypa.io/en/stable/) is the official package installer for Python, meaning you can use it to install any python library that is in the [Python Package Index](https://pypi.org/). For example, pip can be used to install commonly used python packages that are not part of the default python installation, such as [NumPy](https://www.numpy.org/), [Pandas](https://pandas.pydata.org/), [matplotlib](https://matplotlib.org/), etc.
 ```
@@ -71,12 +72,12 @@ There are **many** options, such as the historically popular [vi, or vim](https:
 
 Beyond editing, many developers choose to use [Integrated development environments (IDEs)](https://en.wikipedia.org/wiki/Integrated_development_environment), which offer additional functionality like in-app code execution/compiling and debugging. The text editors highlighted above offer much of the same functionality, and with the right plugins would generally be considered IDEs even though they don't generally offer code compilation. There are [many top IDEs](https://www.keycdn.com/blog/best-ide), but each will have different strengths and many are not designed to work for python. To offer debugging and code execution features, an IDE must support the programming language in question, so if and when you are choosing to use an IDE, the languages supported and the specific features offered will be an important deciding factor. There are two popular IDEs specifically designed for Python that are worth being aware of, [PyCharm](https://www.jetbrains.com/pycharm/) and [Spyder](https://www.spyder-ide.org/). One important note about using IDEs: because these tools allow you to test and run code in-app, your tool of choice will need to be correctly linked to your software installations - meaning the IDE environment will need to include the appropriate path to your Python installation, etc. to work properly. We discuss this more in the section on [Configuring your environment](#environment).
 
-Also worth mentioning is the [lightweight](https://en.wikipedia.org/wiki/Lightweight_software) text-editor/IDE, [Geany](https://www.geany.org/), which is the option available by default for the Raspberry Pi. One of the key selling features of Geany is that it is light-weight - meaning it does not require a lot of memory or CPU - making it ideal for the equally [lightweight](https://whatis.techtarget.com/definition/lightweight) Raspberry Pi. That said, although Geany does offer many of the basic features one might look for in a text-editor, it's lightweight nature means that it does not offer the same wealth of features that many of the other options we've discussed do offer. 
+Also worth mentioning is the [lightweight](https://en.wikipedia.org/wiki/Lightweight_software) text-editor/IDE, [Geany](https://www.geany.org/), which is the option available by default for the Raspberry Pi. One of the key selling features of Geany is that it is light-weight - meaning it does not require a lot of memory or CPU - making it ideal for the equally [lightweight](https://whatis.techtarget.com/definition/lightweight) Raspberry Pi. That said, although Geany does offer many of the basic features one might look for in a text-editor, it's lightweight nature means that it does not offer the same wealth of features that many of the other options we've discussed do offer.  
 
 
 <a name="managers"></a>
 ## Package Managers
-During this class, we will rely heavily on several programming tools, namely [Python](https://www.python.org/), [Git](https://git-scm.com/), and [Jupyter](https://jupyter.org/), along with many supporting Python and Unix packages. These tools can all be downloaded and installed separately for your operating system, and supporting Python and Unix packages can also often be installed or built from the source. However, most of these packages will contain interdependencies that are version specific, so it can become challenging to resolve conflicts. For this reason, a [Package Manager](https://en.wikipedia.org/wiki/Package_manager) is typically used to handle the installation of any necessary software packages and any corresponding dependencies (other software those packages rely on). However, in most cases, there will not be a single package manager able to handle all installations. So while you may use an OS-specific package manager to install tools like Python, to install python packages you would then use the python package manager, [pip](https://pip.pypa.io/en/stable/). **Note:** Pip usually gets installed along with python, but you can also install it yourself using [get-pip.py](https://pip.pypa.io/en/stable/installing/). 
+During this class, we will rely heavily on several programming tools, namely [Python](https://www.python.org/), [Git](https://git-scm.com/), and [Jupyter](https://jupyter.org/), along with many supporting Python and Unix packages. These tools can all be downloaded and installed separately for your operating system, and supporting Python and Unix packages can also often be installed or built from the source. However, most of these packages will contain interdependencies that are version specific, so it can become challenging to resolve conflicts. For this reason, a [Package Manager](https://en.wikipedia.org/wiki/Package_manager) is typically used to handle the installation of any necessary software packages and any corresponding dependencies (other software those packages rely on). However, in most cases, there will not be a single package manager able to handle all installations. So while you may use an OS-specific package manager to install tools like Python, to install python packages you would then use the python package manager, [pip](https://pip.pypa.io/en/stable/). **Note:** Pip usually gets installed along with python, but you can also install it yourself using [get-pip.py](https://pip.pypa.io/en/stable/installing/).  
 
 There are often many package management tools to choose from. Generally, the major differences will be related to which software packages and versions a given manager maintains, and how they handle dependencies and conflicts between packages. Package management and understanding your environment - specifically the significance of your PATH, come up frequently as we get into the [installation details](https://github.com/alihanks/E11/wiki/Software-Installation-Guide) for specific tools (Python, Git, etc.) - see the section on [Configuring your environment](#environment). I will discuss some of the most widely used options for each operating system here, but a full list of package managers of all types for all systems can be found [here](https://en.wikipedia.org/wiki/List_of_software_package_management_systems).  
 
@@ -105,7 +106,7 @@ Alternatively, the most popular package manager for Mac OS, [Homebrew](https://d
 Because the Mac OS is proprietary software, open-source package management tools will be more limited and it may be preferable to install some of the necessary software through stand-alone installers or the [Mac App Store](https://www.apple.com/ca/osx/apps/app-store/) - the proprietary Apple software manager. That said, package management tools can do a good job of helping to handled dependencies and keep software updated. Because of the risk of incompatibility with system tools that are not handled by the package manager, it is generally recommended that you keep packages installed using package managers in a manager specific [path](https://en.wikipedia.org/wiki/Path_(computing)). However, some of the more popular package managers for Mac OS recommend using shared system paths (`/opt/local` or `/usr/local`) as specific package builds often work better in that case. In these cases, `/usr/local` is less likely to cause issues.  
 
 
-The most highly recommended package manager for Mac OS is [Homebrew](https://brew.sh/). A helpful overview of how to use Homebrew and Homebrew Cask can be found [here](https://www.howtogeek.com/211541/homebrew-for-os-x-easily-installs-desktop-apps-and-terminal-utilities/). To [install Homebrew](https://www.howtogeek.com/211541/homebrew-for-os-x-easily-installs-desktop-apps-and-terminal-utilities/) from the command line type:
+Though there are [several package managers](https://www.slant.co/topics/511/~best-mac-package-managers) available for MacOS, the most highly recommended is [Homebrew](https://brew.sh/). A helpful overview of how to use Homebrew and Homebrew Cask can be found [here](https://www.howtogeek.com/211541/homebrew-for-os-x-easily-installs-desktop-apps-and-terminal-utilities/). To install Homebrew from the command line type:
 ```
 $ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
@@ -132,7 +133,7 @@ choco install <package>
 <a name="environment"></a>
 ## Configuring your environment
 
-In the context of software installation and code execution, it is important to understand your computer [environment](https://www.webopedia.com/TERM/E/environment.html): what it is, how to modify it, and how to access environment variables when needed. Specifically, there are key elements of your environment such as the [PATH](https://en.wikipedia.org/wiki/PATH_(variable)) variable, which indicates to the system where to look for the appropriate software executables, that can be modified when you wish to use particular software. When we talk about virtual environments in the context of Python and Anaconda, this essentially comes down to changing your `PATH` to point to a specific set of executables, which in turn points python to a configuration unique to that environment. Environment variables can also come into play as a method for allowing code to be configurable by the user. 
+In the context of software installation and code execution, it is important to understand your computer [environment](https://www.webopedia.com/TERM/E/environment.html): what it is, how to modify it, and how to access environment variables when needed. Specifically, there are key elements of your environment such as the [PATH](https://en.wikipedia.org/wiki/PATH_(variable)) variable, which indicates to the system where to look for the appropriate software executables, that can be modified when you wish to use particular software. When we talk about virtual environments in the context of Python and Anaconda, this essentially comes down to changing your `PATH` to point to a specific set of executables, which in turn points python to a configuration unique to that environment. Environment variables can also come into play as a method for allowing code to be configurable by the user.  
 
 As a first step to becoming familiar with your environment, if you open your bash terminal and type `printenv`, you will see your full current environment. You should see many environment variables specific to your system and how you have configured your terminal, including key variables like:
 ```
@@ -148,18 +149,85 @@ One of the most import variables listed in this example is your `PATH`, which po
 
 Another variable that doesn't come up as often with interpreted languages like Python, but can still be important to be aware of, is your `LD_LIBRARY_PATH`. This path is distinct from your `PATH`, pointing to compiled code libraries, and usually will look similar to this:`LD_LIBRARY_PATH=:/opt/local/lib:/usr/local/lib`. Although Python does rely heavily on compiled libraries, the details are largely hidden from the user. When using compiled languages like C++ or Java, you as a developer would encounter your `LD_LIBRARY_PATH` much more.  
 
-As mentioned, we spent some time discussing the importance of virtual environments when installing Python packages. Essentially, these virtual environments are doing two things: they are creating a unique installation of python and all associated libraries, and they are adding the file-system path to that installation to the `PATH` for that environment. When you activate a specific virtual environment, you are simply updating your `PATH` environment variable to include the appropriate file-system path. You can do this explicitly with `export PATH=<new-environment-path>:$PATH`, rather than using `source activate` or `activate`. NOTE: <> is used to indicate a place-holder for user-specific input and should not remain, so a specific example would be `export PATH=/Users/alihanks/anaconda3/envs/py37/bin:$PATH` if I wanted to use a special conda environment I'd created called py37. This can come in handy when you wish to use a specific conda environment within a shell script or some other automated command-line process such as a [cron job](https://en.wikipedia.org/wiki/Cron).
+As mentioned, we spent some time discussing the importance of virtual environments when installing Python packages. Essentially, these virtual environments are doing two things: they are creating a unique installation of python and all associated libraries, and they are adding the file-system path to that installation to the `PATH` for that environment. When you activate a specific virtual environment, you are simply updating your `PATH` environment variable to include the appropriate file-system path. You can do this explicitly with `export PATH=<new-environment-path>:$PATH`, rather than using `source activate` or `activate`. NOTE: <> is used to indicate a place-holder for user-specific input and should not remain, so a specific example would be `export PATH=/Users/alihanks/anaconda3/envs/py37/bin:$PATH` if I wanted to use a special conda environment I'd created called py37. This can come in handy when you wish to use a specific conda environment within a shell script or some other automated command-line process such as a [cron job](https://en.wikipedia.org/wiki/Cron).  
 
 Your `PATH` will likely come up in the context of the other software tools we've discussed. We cover one of the ways this can be an issue, namely when using Anaconda for python installations, and what to do to fix it the [Troubleshooting](https://github.com/alihanks/E11/wiki/Software-Installation-Guide#issues) section of the installation guide. As we mentioned in the section on IDEs and text editors, this can also come up in that context because your development tool needs to know where to find the relevant software packages during code testing and debugging. The steps for setting your path laid out in the Troubleshooting discussion are applicable for most other situations, but combining the use of an IDE and a virtual environment can require a bit more care. This will generally be specific to your chosen IDE. For example, PyCharm handles some additional software installation, including venv, and has [specific guidelines](https://www.jetbrains.com/help/pycharm/creating-virtual-environment.html) for making use of this tool from within PyCharm. We won't spend time here going over the appropriate steps for each IDE, just be aware that you will likely need to take care to determine the appropriate method for your use-case.
 
 <a name="refs"></a>
 ## References
-* [Installing Windows Bash Shell](https://www.windowscentral.com/how-install-bash-shell-command-line-windows-10)
-* [Installing Anaconda](https://docs.anaconda.com/anaconda/install/)
-* [Introduction to `conda`](https://docs.conda.io/projects/conda/en/latest/user-guide/getting-started.html)
-* [Installing Git](https://www.atlassian.com/git/tutorials/install-git)
-* [GitHub](https://github.com/), [GitHub Wikipedia page](https://en.wikipedia.org/wiki/GitHub)
-* [Git for Mac](https://sourceforge.net/projects/git-osx-installer/files/), [Git for Windows](https://gitforwindows.org/)
-* [Jupyter Notebooks](https://jupyter-notebook.readthedocs.io/en/stable/notebook.html)
-* [Nano](https://www.nano-editor.org/docs.php)
-* [Editing the Windows `PATH`](https://www.architectryan.com/2018/03/17/add-to-the-path-on-windows-10/)
+* [Raspbian](https://www.raspberrypi.org/documentation/raspbian/)
+* [Graphical User Interface (GUI)](https://en.wikipedia.org/wiki/Graphical_user_interface)
+* [Command-line user Interface (CLI)](https://en.wikipedia.org/wiki/Command-line_interface)
+* [command-line tools](https://github.com/alihanks/E11/wiki/Command-line-tools)
+* [Top terminal emulators](https://opensource.com/life/17/10/top-terminal-emulators)
+   * [(Gnome) terminal](https://help.gnome.org/users/gnome-terminal/stable/)
+   * [KDE Konsole](https://konsole.kde.org/)
+   * [xterm](https://en.wikipedia.org/wiki/Xterm)
+   * [Mac terminal apps](https://www.macobserver.com/news/mac-terminal-app-alternatives/)
+      * [iTerm2](https://www.iterm2.com/)
+      * [XQuartz](https://www.xquartz.org/)
+   * [cmd.exe](https://en.wikipedia.org/wiki/Cmd.exe)
+   * [Power Shell](https://docs.microsoft.com/en-us/powershell/?view=powershell-6)
+   * [Windows Bash](https://www.windowscentral.com/how-install-bash-shell-command-line-windows-10)
+   * [Git for Windows](https://git-scm.com/download/win)
+* [Anaconda](https://www.anaconda.com/)
+   * [Anaconda Installation](https://www.anaconda.com/distribution/)
+* [Mercurial](https://www.mercurial-scm.org/)
+* [Git](https://git-scm.com/)
+   * [Installing git](https://www.atlassian.com/git/tutorials/install-git)
+   * [GitHub](https://github.com/)
+   * [GitLab](https://about.gitlab.com/)
+   * [git command-line cheat sheet](https://github.github.com/training-kit/downloads/github-git-cheat-sheet.pdf)
+   * [GitHub Desktop app](https://desktop.github.com/)
+* [Python](https://www.python.org/)
+* [Pip](https://pip.pypa.io/en/stable/)
+  * [Installing Pip stand-alone](https://pip.pypa.io/en/stable/installing/)
+* [Python Package Index](https://pypi.org/)
+   * [NumPy](https://www.numpy.org/)
+   * [Pandas](https://pandas.pydata.org/)
+   * [matplotlib](https://matplotlib.org/)
+* [virtualenv](https://virtualenv.pypa.io/en/stable/)
+* [conda environment](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html)
+   * [sharing conda environments](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#sharing-an-environment)
+* [pipenv](https://pypi.org/project/pipenv/)
+   * [pipenv installation tutorial](https://docs.pipenv.org/en/latest/install/)
+* [overview of virtual environments](https://docs.python-guide.org/dev/virtualenvs/)
+* [Jupyter notebooks](https://jupyter.org/)
+   * [Jupyter Documentation](https://jupyter-notebook.readthedocs.io/en/stable/notebook.html)
+   * [Notebook slides](https://medium.com/@mjspeck/presenting-code-using-jupyter-notebook-slides-a8a3c3b59d67)
+* [markdown](https://daringfireball.net/projects/markdown/)
+* [text editor](https://en.wikipedia.org/wiki/Text_editor)
+   * [vim](https://www.vim.org/)
+   * [emacs](https://www.gnu.org/software/emacs/)
+   * [atom](https://atom.io/)
+   * [Visual Studio Code](https://code.visualstudio.com/)
+   * [Sublime Text](https://www.sublimetext.com/)
+* [List of editors](https://en.wikipedia.org/wiki/List_of_text_editors)
+* [Integrated development environments (IDEs)](https://en.wikipedia.org/wiki/Integrated_development_environment)
+   * [Top IDEs](https://www.keycdn.com/blog/best-ide)
+   * [PyCharm](https://www.jetbrains.com/pycharm/)
+   * [Spyder](https://www.spyder-ide.org/)
+   * [Geany](https://www.geany.org/)
+* [list of package managers](https://en.wikipedia.org/wiki/List_of_software_package_management_systems)
+* [Linux package managers](https://www.tecmint.com/linux-package-managers/)
+   * [APT](https://en.wikipedia.org/wiki/APT_(Package_Manager))
+   * [Homebrew for Linux](https://docs.brew.sh/Homebrew-on-Linux)
+* [macOS package managers](https://www.slant.co/topics/511/~best-mac-package-managers)
+   * [Mac App Store](https://www.apple.com/ca/osx/apps/app-store/)
+   * [Homebrew](https://brew.sh/)
+   * [Homebrew How-to](https://www.howtogeek.com/211541/homebrew-for-os-x-easily-installs-desktop-apps-and-terminal-utilities/)
+* [Windows package managers](https://techwiser.com/windows-package-manager/)
+   * [Windows Store](https://www.microsoft.com/en-us/store/apps/windows)
+   * [chocolatey](https://chocolatey.org/)
+* [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/about))
+* [Centralized Version Control](https://git-scm.com/book/en/v1/Getting-Started-About-Version-Control#Centralized-Version-Control-Systems)
+* [Internet Hosting](https://en.wikipedia.org/wiki/Internet_hosting_service)
+* [Computing Server](https://en.wikipedia.org/wiki/Server_(computing))
+* [Software Library](https://en.wikipedia.org/wiki/Library_(computing))
+* [Lightweight - software](https://en.wikipedia.org/wiki/Lightweight_software)
+* [path](https://en.wikipedia.org/wiki/Path_(computing))
+* [environment](https://www.webopedia.com/TERM/E/environment.html)
+* [PATH](https://en.wikipedia.org/wiki/PATH_(variable))
+* [PyCharm environments](https://www.jetbrains.com/help/pycharm/creating-virtual-environment.html)
+* [`wget`](https://en.wikipedia.org/wiki/Wget)
+* [cron job](https://en.wikipedia.org/wiki/Cron)
