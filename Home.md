@@ -7,7 +7,7 @@ Much of the work for this course will involve software development. Your softwar
 Once you have completed the necessary software installations, you should go check each of these pages and the resources they provide to ensure you are fully familiar with the various software tools you will be using.
 * [Command line tools](https://github.com/alihanks/E11/wiki/Command-line-tools)
 * [Version Control with Git](https://github.com/alihanks/E11/wiki/Version-Control-with-Git)
-* [Python programming]
+* [Programming with Python and Jupyter](https://github.com/alihanks/E11/wiki/Using-Python-and-Jupyter)
 
 
 
