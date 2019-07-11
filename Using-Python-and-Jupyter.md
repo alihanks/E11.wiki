@@ -28,3 +28,5 @@ Advanced Concepts:
 3. [Debugging](http://swcarpentry.github.io/python-novice-inflammation/09-debugging/index.html)
 4. [Command-line Programs](http://swcarpentry.github.io/python-novice-inflammation/10-cmdline/index.html)
 5. [Programming Style](http://swcarpentry.github.io/python-novice-gapminder/18-style/index.html)
+
+Jupyter notebooks will offer a useful tool for writing, testing, and executing code as you work through the lessons listed below and our class and lab activities. The ability intersperse Markdown comments and blocks of code to be executed, and embed plots makes Jupyter a useful way of documenting and presenting your work. Jupyter cells can also be [converted directly to slide decks](https://medium.com/learning-machine-learning/present-your-data-science-projects-with-jupyter-slides-75f20735eb0f) for your class presentations related to code development.
